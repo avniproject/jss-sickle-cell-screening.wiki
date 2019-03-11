@@ -2,6 +2,7 @@
 
 ## List of Reports-
 [1. Count of all ANC/Non-ANC](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#1-count-of-all-ancnon-anc)
+
 2. List of all registered Beneficiaries.
 3. Relative Screening Report
 4. New Enrolment(screened) Vs Diseased
@@ -40,7 +41,7 @@ This report shows the summary of genotype in the area in ANC and Non-ANC cases.
 
 |Columns| Description |
 |-------|-------------|
-Name | Name of beneficiary register in the system |
+|Name | Name of beneficiary register in the system |
 Caste | 
 Husband/Father Name | Husband or Father name of Beneficiary
 DOB | Date of birth of beneficiary
@@ -74,9 +75,10 @@ Village, Block, Name, Enrollment Number.
 
 The user wants to see the list of all relatives of the women who have got trait (AS) or sickle cell disease (SS/Beta Thal/Other)
 
-**Criteria / Logic for data:**  show all the registered relative for the ANC who detected as sickle cell positive.
+**Criteria / Logic for data:**  Show all the registered relative for the ANC who detected as sickle cell positive.
 
 **Columns (along with logic for columns except the basic ones):**
+
 | Columns | Description |
 |---------|-------------|
 | Name | 
@@ -94,7 +96,108 @@ Relation |
 Relative Block | 
 Relative Village |
 Relative Phone Number |  
-Relative Reg Date | .  
+Relative Reg Date | 
 Screened(Yes if enrolment done, No if enrolment not done).
 
 Filters: Genotype of PW, Block, Village(of Women), Genotype of Relative
+
+### 4. New Enrolment(screened) Vs Diseased
+
+**Title / Metabase Question name:** New Enrolment(screened) Vs Diseased
+
+**Context / Purpose of the report:** The client needs the report of new screened cases each month and each week and out of these how many are the sickle cell positive.
+
+**Criteria / Logic for data:**
+Definition of Positive –  Trait and Sickle cell disease (AS, SS, Beta Thal and Other by HPLC test)
+Definition of No of new Screenings – All enrolled people
+We need the Villages where enrolment is 0 for that time period.
+
+**Columns (along with logic for columns except the basic ones):**
+
+| Columns | Description |
+|---------|-------------|
+| Block | 
+| Village | 
+| No of new Screenings | 
+| Positive Cases | 
+| ANC Screened | 
+| Non-ANC Screened | 
+
+### 5. Report for Users
+
+**Title / Metabase Question name:** Report for Users
+
+**Context / Purpose of the report:**
+
+**Criteria / Logic for data:**
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Columns | Description|
+|--------|------------|
+|ANM Name
+|Total Sample (Individual)
+|ANC
+|ANC +ve
+|Non ANC
+|Non ANC +ve
+|Due ANC(Registered but not screened)
+|AS
+|AA
+|SS
+|Beta thal
+|Others
+
+**Filters:** Date Range (on Date of Registration) 
+
+### 6. Sample Status(Pending Sample)
+
+**Title / Metabase Question name:** Sample status (Pending Sample).
+
+**Context / Purpose of the report:** User wants to track the sample collected by HW. Based on the result of the sample user will know whether the screening is done for that sample or any step is still pending.
+
+**Criteria / Logic for data:** Show all the cases that are in process of screening or screened.
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Columns | Description |
+|--------|-------------|
+|Name | 
+DOB | 
+Gender | 
+Husband/Father Name | 
+Block | 
+Village | 
+Address | 
+Registration Date | 
+Phone Number  | 
+Sample Number | 
+Date of collection  | 
+Name of Lab| 
+Date of send to lab | 
+Solubility result | 
+Electrophoresis result | 
+HPLC Result | 
+ANC/Non-ANC |
+
+Filters: Name of the lab, ANC/Non-ANC, Based on sample pending for the type of test (eg. – Solubility, electrophoresis, HPLC), Date of collection (Date range).
+
+### 7. Uncoaded Villages
+
+**Title / Metabase Question name:** Uncoded Villages
+
+**Context / Purpose of the report:** The implementation doesn’t have a complete list of all the villages so we have put a village called ‘Other’. Once this is selected a question appears in registration form which asks for ‘Other village name’. The coordinators will keep reviewing these free text fields and keep on asking us to added coded list of villages. 
+
+**Criteria / Logic for data:**
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Columns | Description |
+|--------|-------------|
+Other Village name | 
+Block name | 
+District name | 
+Individual name | 
+Registration date
+
+**Filters:** Date filter on registration date
