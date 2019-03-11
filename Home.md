@@ -42,10 +42,10 @@ Village | Village of the beneficiary
 Address | Complete address of the beneficiary
 Registration Date| Date when the person got registered in the system (sickle cell app)
 Enrolment Date | Date when the person got enrolled in the sickle cell program in the sickle cell app
-Phone Number | 
-ANC/Non-ANC(Possible values: ‘ANC’, ‘NON-ANC’) | 
-HB | 
-Blood Group | 
-Hemoglobin Genotype | 
+Phone Number | A contact number related to beneficiary
+ANC/Non-ANC(Possible values: ‘ANC’, ‘NON-ANC’) | Write ANC or Non-ANC based on whether the beneficiary is currently pregnant or not.
+HB | Haemoglobin of the beneficiary
+Blood Group | Blood group of beneficiary
+Haemoglobin Genotype | Hemoglobin Genotype of the beneficiary
 
 
