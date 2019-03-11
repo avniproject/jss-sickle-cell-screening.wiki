@@ -11,7 +11,7 @@
 
 ### 1. Count of all ANC/Non-ANC:
 
-Title of the Report on Metabase : [Count all ANC/Non-ANC](https://reporting.openchs.org/question/299)
+**Title of the Report on Metabase :** [Count all ANC/Non-ANC](https://reporting.openchs.org/question/299)
 
 ### Criteria / Logic for data: ##  
 
@@ -24,4 +24,6 @@ This report shows the summary of genotype in the area in ANC and Non-ANC cases.
 | ANC| Total ANC cases found solubility +ve in the area| Total ANC cases found solubility -ve in the area| Total ANC cases found with `AA` genotype in the area| Total ANC cases found with `AS` genotype in the area| Total ANC cases found with `SS` genotype in the area| Total ANC cases found with `Beta Thal` genotype in the area| Total ANC cases found with `Other` genotype in the area
 | Non-ANC| Total Non-ANC cases found solubility +ve in the area| Total Non-ANC cases found solubility -ve in the area| Total Non-ANC cases found with `AA` genotype in the area| Total Non-ANC cases found with `AS` genotype in the area| Total Non-ANC cases found with `SS` genotype in the area| Total Non-ANC cases found with `Beta Thal` genotype in the area| Total Non-ANC cases found with `Other` genotype in the area
 
+
+### 2. List of all registered Beneficiaries:
 
