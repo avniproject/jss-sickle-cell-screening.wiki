@@ -11,7 +11,7 @@
 
 [5. Report for Users](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#5-report-for-users)
 
-[6. Sample Status (Pending Sample)](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/_edit#6-sample-statuspending-sample)
+[6. Sample Status (Pending Sample)](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#6-sample-statuspending-sample)
 
 [7. Uncoded Villages](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#7-uncoaded-villages)
 
