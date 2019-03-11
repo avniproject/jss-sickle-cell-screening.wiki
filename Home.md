@@ -27,3 +27,25 @@ This report shows the summary of genotype in the area in ANC and Non-ANC cases.
 
 ### 2. List of all registered Beneficiaries:
 
+**Title of the report in Metabase:** [Line list of all Registered Beneficiaries](https://reporting.openchs.org/question/218)
+
+**Criteria / Logic for data: Show all the cases that are in process of screening or screened:**
+
+|Columns| Description |
+|-------|-------------|
+Name | 
+DOB | 
+Gender | 
+Husband/Father Name | 
+Block | 
+Village | 
+Address | 
+Registration Date| 
+Enrolment Date | 
+Phone Number | 
+ANC/Non-ANC(Possible values: ‘ANC’, ‘NON-ANC’) | 
+HB | 
+Blood Group | 
+Hemoglobin Genotype | 
+
+
