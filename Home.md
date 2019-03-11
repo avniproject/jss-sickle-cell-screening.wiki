@@ -3,12 +3,17 @@
 ## List of Reports-
 [1. Count of all ANC/Non-ANC](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#1-count-of-all-ancnon-anc)
 
-2. List of all registered Beneficiaries.
-3. Relative Screening Report
-4. New Enrolment(screened) Vs Diseased
-5. Report for Users
-6. Sample Status(Pending Sample)
-7. Uncoaded Villages
+[2. List of all registered Benificiaries](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki#2-list-of-all-registered-beneficiaries)
+
+[3. Relative Screening Report](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#3-relative-screening-report)
+
+[4. New Enrolment(screened) Vs Diseased](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#4-new-enrolmentscreened-vs-diseased)
+
+[5. Report for Users](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#5-report-for-users)
+
+[6. Sample Status (Pending Sample)](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/_edit#6-sample-statuspending-sample)
+
+[7. Uncoded Villages](https://github.com/OpenCHS/jss-sickle-cell-screening/wiki/Home/#7-uncoaded-villages)
 
 ### 1. Count of all ANC/Non-ANC:
 
