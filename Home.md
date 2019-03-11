@@ -33,15 +33,15 @@ This report shows the summary of genotype in the area in ANC and Non-ANC cases.
 
 |Columns| Description |
 |-------|-------------|
-Name | 
-DOB | 
-Gender | 
-Husband/Father Name | 
-Block | 
-Village | 
-Address | 
-Registration Date| 
-Enrolment Date | 
+Name | Name of beneficiary register in the system |
+DOB | Date of birth of beneficiary
+Gender | Gender of Beneficiary
+Husband/Father Name | Husband or Father name of Beneficiary
+Block | Block or Tehsil of the beneficiary
+Village | Village of the beneficiary
+Address | Complete address of the beneficiary
+Registration Date| Date when the person got registered in the system (sickle cell app)
+Enrolment Date | Date when the person got enrolled in the sickle cell program in the sickle cell app
 Phone Number | 
 ANC/Non-ANC(Possible values: ‘ANC’, ‘NON-ANC’) | 
 HB | 
