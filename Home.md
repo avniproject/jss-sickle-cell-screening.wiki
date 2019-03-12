@@ -106,7 +106,7 @@ Filters: Genotype of PW, Block, Village(of Women), Genotype of Relative
 
 ### 4. New Enrolment(screened) Vs Diseased
 
-**Title / Metabase Question name:** New Enrolment(screened) Vs Diseased
+**Title / Metabase Question name:** [New Enrolment(Screened) Vs Diseased](https://reporting.openchs.org/question/220)
 
 **Context / Purpose of the report:** The client needs the report of new screened cases each month and each week and out of these how many are the sickle cell positive.
 
@@ -128,7 +128,7 @@ We need the Villages where enrolment is 0 for that time period.
 
 ### 5. Report for Users
 
-**Title / Metabase Question name:** Report for Users
+**Title / Metabase Question name:** [Report for Users](https://reporting.openchs.org/question/300)
 
 **Context / Purpose of the report:**
 
@@ -155,7 +155,7 @@ We need the Villages where enrolment is 0 for that time period.
 
 ### 6. Sample Status(Pending Sample)
 
-**Title / Metabase Question name:** Sample status (Pending Sample).
+**Title / Metabase Question name:** [Sample Status (Pending Sample)](https://reporting.openchs.org/question/300)
 
 **Context / Purpose of the report:** User wants to track the sample collected by HW. Based on the result of the sample user will know whether the screening is done for that sample or any step is still pending.
 
@@ -187,7 +187,7 @@ Filters: Name of the lab, ANC/Non-ANC, Based on sample pending for the type of t
 
 ### 7. Uncoaded Villages
 
-**Title / Metabase Question name:** Uncoded Villages
+**Title / Metabase Question name:** [Uncoded Village](https://reporting.openchs.org/question/250)
 
 **Context / Purpose of the report:** The implementation doesn’t have a complete list of all the villages so we have put a village called ‘Other’. Once this is selected a question appears in registration form which asks for ‘Other village name’. The coordinators will keep reviewing these free text fields and keep on asking us to added coded list of villages. 
 
