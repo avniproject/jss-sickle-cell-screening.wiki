@@ -74,11 +74,9 @@ Village, Block, Name, Enrollment Number.
 
 ### 3. Relative Screening Report:
 
-**Title / Metabase Question name: Relative Screening Report:**
+**Title / Metabase Question name:** [Relative Screening Report](https://reporting.openchs.org/question/242)
 
-**Context / Purpose of the report:**
-
-The user wants to see the list of all relatives of the women who have got trait (AS) or sickle cell disease (SS/Beta Thal/Other)
+**Context / Purpose of the report:** The user wants to see the list of all relatives of the women who have got trait (AS) or sickle cell disease (SS/Beta Thal/Other)
 
 **Criteria / Logic for data:**  Show all the registered relative for the ANC who detected as sickle cell positive.
 
@@ -86,23 +84,23 @@ The user wants to see the list of all relatives of the women who have got trait 
 
 | Columns | Description |
 |---------|-------------|
-| Name | 
-DOB | 
-Gender | 
-Husband/Father Name | 
-Block | 
-Village | 
-Address | 
-Registration Date | 
-Phone Number |  
-Genotype of PW | 
-Relative Name | 
-Relation | 
-Relative Block | 
-Relative Village |
-Relative Phone Number |  
-Relative Reg Date | 
-Screened(Yes if enrolment done, No if enrolment not done).
+| Name | Name of Pregnant Woman
+DOB | DOB of Pregnant Woman
+Gender | Female by default
+Husband/Father Name | Name of Husband or Father of Pregnant Woman
+Block | Block/Taluka of Pregnant Woman 
+Village | Village of Pregnant Woman
+Address | Complete address of Pregnant Woman
+Registration Date | Date when pregnant woman got registered in the system
+Phone Number |  Contact number of Pregnant woman
+Genotype of PW | HB genotype of Pregnant woman (Options - AS,SS,Beta Thal or Other)
+Relative Name | Name of relative registered of the pregnant woman in the system
+Relation | Relation between Pregnant woman and the relative
+Relative Block | Block/Taluka of Relative
+Relative Village | Village of Relative
+Relative Phone Number |  Contact number of Relative
+Relative Reg Date | Date when relative got registered in the system
+Screened | Yes if enrolment done, No if enrolment not done
 
 Filters: Genotype of PW, Block, Village(of Women), Genotype of Relative
 
