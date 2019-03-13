@@ -164,25 +164,25 @@ Definition of No of new Screenings – All enrolled people
 
 |Columns | Description |
 |--------|-------------|
-|Name | 
-DOB | 
-Gender | 
-Husband/Father Name | 
-Block | 
-Village | 
-Address | 
-Registration Date | 
-Phone Number  | 
-Sample Number | 
-Date of collection  | 
-Name of Lab| 
-Date of send to lab | 
-Solubility result | 
-Electrophoresis result | 
-HPLC Result | 
-ANC/Non-ANC |
+|Name | Name of beneficiary for whom sample is pending
+DOB | Date of Birth of Beneficiary
+Gender | Gender of Beneficiary
+Husband/Father Name | Name of Husbancd or Father of Beneficiary
+Block | Block of Beneficiary residence
+Village | Village of Beneficiary
+Address | Complete address of Beneficiary
+Registration Date | Date when the Beneficiary got registered in the system
+Phone Number  | Contact number of Beneficiary
+Sample Number | Enrolment Number of Beneficiary
+Date of collection  | Date when the sample got collected from the field.
+Name of Lab| Name of the lab where the sample is sent for diagnosis.
+Date of send to lab | date when sample was sent to lab.
+Solubility result | Result of solubility from field or from lab
+Electrophoresis result | Result of Electrophoresis from lab
+HPLC Result | Result of HPLC from lab
+ANC/Non-ANC | Whether `ANC` or `Non-ANC` will come in this column based on if the case is pregnancy case or not
 
-Filters: Name of the lab, ANC/Non-ANC, Based on sample pending for the type of test (eg. – Solubility, electrophoresis, HPLC), Date of collection (Date range).
+**Filters:** Name of the lab, ANC/Non-ANC, Based on sample pending for the type of test (eg. – Solubility, electrophoresis, HPLC), Date of collection (Date range).
 
 ### 7. Uncoaded Villages
 
@@ -196,10 +196,10 @@ Filters: Name of the lab, ANC/Non-ANC, Based on sample pending for the type of t
 
 |Columns | Description |
 |--------|-------------|
-Other Village name | 
-Block name | 
-District name | 
-Individual name | 
-Registration date | 
+Other Village name | Name of Village entered in Other village name in the registration form
+Block name | Name of block where that block is
+District name | Name of district where that block is
+Individual name | Name of individual in which registration form the village name has been captured.
+Registration date | date of registration of that registration form when that form has been filled
 
 **Filters:** Date filter on registration date
